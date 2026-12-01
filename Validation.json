@@ -1,6 +1,6 @@
 {
   "family": "Intel One Mono",
-  "validation_date": "2026-12-02",
+  "validation_date": "2026-11-25",
   "all_checks_passed": true,
   "total_failed_checks": 0,
   "total_TTF_rasterizer_loads": 44320,
@@ -15,7 +15,7 @@
   "fonts": [
     {
       "file": "IntelOneMono-Bold.ttf",
-      "sha256": "877b40dfa1511a4dda980eeab2e984bd7f577b1c09593c074534b1d1b299c8f3",
+      "sha256": "299b892ff107d1204830fa73982ddf2d9a634be05a2fee5e7d23446761ab79cb",
       "source_sha256": "30c297c63a73921bcfb392904f5541faf2722f8739cc4fe9739ac14f8c8eaec6",
       "checks": {
         "ots": true,
@@ -71,12 +71,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -160,14 +160,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 502,
-      "recorded_xheight": 502,
+      "real_xheight": 512,
+      "recorded_xheight": 512,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-BoldItalic.ttf",
-      "sha256": "c5b8ebc79affa6a5b1ae81c83499b2c25691530aacb81371f40678ef8f1de5ea",
+      "sha256": "d209d1347ed4e963a514e2537295b583750f5815fdb3c5d5452906db2e7f8ce2",
       "source_sha256": "2b0f7c4e13845c3720c07a5d4efe9df626d3be10f606e5c94732ef4b3f36d3bd",
       "checks": {
         "ots": true,
@@ -223,12 +223,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -312,14 +312,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 502,
-      "recorded_xheight": 502,
+      "real_xheight": 512,
+      "recorded_xheight": 512,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Italic.ttf",
-      "sha256": "4218148fdc7bbfa34227958d15a6a2763fbff0d9e38f997ebae2c5b47bb9d7a8",
+      "sha256": "8b81c051f08c019b13198db3ef9f238bba830d4c1014caf5fe601b364542c743",
       "source_sha256": "8ef394a3e9d3d83d07556a14c04a9a1ceac8deaae152c608d82145c42812ace1",
       "checks": {
         "ots": true,
@@ -376,12 +376,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -465,14 +465,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 490,
-      "recorded_xheight": 490,
+      "real_xheight": 500,
+      "recorded_xheight": 500,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Light.ttf",
-      "sha256": "21467862e36f77053d0c4050d6d0b3101af5c58afe44c9eb29830cf1714c7c07",
+      "sha256": "821dbd300cc78eeedbf3d6ba735e94f74e6644f36ead7c23137d383b898114f4",
       "source_sha256": "ac2ce72941aeba486d30da4d55957f15d3888c1f302e73482cf3fe74a56ef2c6",
       "checks": {
         "ots": true,
@@ -528,12 +528,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -617,14 +617,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 485,
-      "recorded_xheight": 485,
+      "real_xheight": 495,
+      "recorded_xheight": 495,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-LightItalic.ttf",
-      "sha256": "a00d2a792217f132d94310b731361d9d7fef9e931fb0d3cb5824f98a4a379845",
+      "sha256": "d0dfb3412c0405b3773fffba6f251be6e5112b5d1b65370313af43306cdbb983",
       "source_sha256": "9a93126429e91bccdda7109860ed0dfdbe3c66ea1702b371dfb17a56b55aef5c",
       "checks": {
         "ots": true,
@@ -680,12 +680,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -704,7 +704,7 @@
       },
       "lowercase_s_spine_thickness": {
         "original": 62.36,
-        "modified": 62.37
+        "modified": 62.36
       },
       "cell_bounds": {
         "0x2500": [
@@ -769,14 +769,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 485,
-      "recorded_xheight": 485,
+      "real_xheight": 495,
+      "recorded_xheight": 495,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Medium.ttf",
-      "sha256": "66da4d4aa3208948845987ae63f9cc15984fbd74e2dc5d15afea6b85b6c324cd",
+      "sha256": "cfdc7b32542a7bbcfc8f0f852c20a294adb690bb730e75d6fcb9a1c130a8462e",
       "source_sha256": "346b87209566d93376205581b22541833375fb835e98f707d76585de5c3b54c9",
       "checks": {
         "ots": true,
@@ -832,12 +832,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -921,14 +921,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 496,
-      "recorded_xheight": 496,
+      "real_xheight": 506,
+      "recorded_xheight": 506,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-MediumItalic.ttf",
-      "sha256": "5c639f50e709db4d0cea6f601609051c9da5f7a092f9d2de5f60d9314c84ce29",
+      "sha256": "a9cb1d839ad9e159275ea876a500298a04ac5921ed7d25df13c10ff2bec3067d",
       "source_sha256": "469b93e5789ff6336840b3e30cb07a288a355d992aa18af7544eec6fed8219ea",
       "checks": {
         "ots": true,
@@ -984,12 +984,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -1008,7 +1008,7 @@
       },
       "lowercase_s_spine_thickness": {
         "original": 103.97,
-        "modified": 103.98
+        "modified": 103.97
       },
       "cell_bounds": {
         "0x2500": [
@@ -1073,14 +1073,14 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 496,
-      "recorded_xheight": 496,
+      "real_xheight": 506,
+      "recorded_xheight": 506,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Regular.ttf",
-      "sha256": "a8903dc05f1cd909d221f7d8c9966ec56fdfb2838f764731b916a09f87528021",
+      "sha256": "68d9c95655c60911fe27bbac6e0f3f4c987a5b69fda52bc881df1a163572667a",
       "source_sha256": "ca7968fea6381d0cfa91ab8f70d50a9fb256867fbe63170aa24bb5afe68532a9",
       "checks": {
         "ots": true,
@@ -1137,12 +1137,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "j́": {
-          "expected_y_delta": 25,
-          "observed_y_delta": 25
+          "expected_y_delta": 35,
+          "observed_y_delta": 35
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -1226,15 +1226,15 @@
         ]
       },
       "outside_Win_bounds": {},
-      "real_xheight": 490,
-      "recorded_xheight": 490,
+      "real_xheight": 500,
+      "recorded_xheight": 500,
       "preferred_line_height": 1300,
       "Win_line_height": 1500
     }
   ],
   "collection": {
     "file": "IntelOneMono.ttc",
-    "sha256": "86c0b2a7401c55a0bda3fe38206de0e07833752b26f6986b90c8f8df7d6d6fbe",
+    "sha256": "aad1e87f589158b96babc0a108fdfd575d25e5beecf718cc020056e778e71ea0",
     "checks": {
       "TTC_signature": true,
       "exactly_eight_faces": true,
