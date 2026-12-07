@@ -1,13 +1,13 @@
 {
   "family": "Intel One Mono",
-  "validation_date": "2026-12-02",
+  "validation_date": "2026-12-07",
   "all_checks_passed": true,
   "total_failed_checks": 0,
   "total_TTF_rasterizer_loads": 44320,
   "total_TTC_rasterizer_loads": 44320,
   "limitations": [
     "No physical macOS or Windows installation was tested; application line-height overrides remain application-dependent.",
-    "Preferred hhea/typo line-height is 1.30 em, while legacy applications reading Win metrics may use 1.50 em.",
+    "Preferred hhea/typo line-height is 1.32 em, while legacy applications reading Win metrics may use 1.50 em.",
     "All standalone glyph bounds fit the Win clipping metrics; arbitrary stacked combining marks may exceed those bounds or overlap at compact spacing.",
     "The original font supports only selected GPOS base/mark combinations; those source limitations remain.",
     "AFDKO otf2ttf does not preserve CFF hinting as TrueType hinting; these final TTFs have converter-generated unhinted outlines."
@@ -15,7 +15,7 @@
   "fonts": [
     {
       "file": "IntelOneMono-Bold.ttf",
-      "sha256": "17407bc8722c775e2ebc2de2f4db17d974eb0598f37a354fff568f078cc89a27",
+      "sha256": "d4e4b2a440b60c7e54737d221790bdad43de41775e200947e4ff28dc8ea8d4f8",
       "source_sha256": "30c297c63a73921bcfb392904f5541faf2722f8739cc4fe9739ac14f8c8eaec6",
       "checks": {
         "ots": true,
@@ -100,74 +100,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          278,
+          288,
           634,
-          422
+          432
         ],
         "0x2502": [
           235,
-          -356,
+          -357,
           379,
-          1056
+          1077
         ],
         "0x2503": [
           199,
-          -356,
+          -357,
           415,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 507,
       "recorded_xheight": 507,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-BoldItalic.ttf",
-      "sha256": "fe7de8bad44b2bca1a32b6df3b359f46493cc9d2ea67cf4b9c40b583f6b47635",
+      "sha256": "f992c8416812331bd38d34da47c62a753f89e1a8c86c348a422ba6cdaf74aac8",
       "source_sha256": "2b0f7c4e13845c3720c07a5d4efe9df626d3be10f606e5c94732ef4b3f36d3bd",
       "checks": {
         "ots": true,
@@ -252,74 +252,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          278,
+          288,
           634,
-          422
+          432
         ],
         "0x2502": [
           235,
-          -356,
+          -357,
           379,
-          1056
+          1077
         ],
         "0x2503": [
           199,
-          -356,
+          -357,
           415,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 507,
       "recorded_xheight": 507,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Italic.ttf",
-      "sha256": "baf53a5fa442c50675252160465eb41d165d04b1acb2d35efd71bc1b4198bc31",
+      "sha256": "1fe749597ee7cacaff0312949beaf11465fcfaea4739594b0ec91bb2950e6680",
       "source_sha256": "8ef394a3e9d3d83d07556a14c04a9a1ceac8deaae152c608d82145c42812ace1",
       "checks": {
         "ots": true,
@@ -405,74 +405,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          307,
+          317,
           634,
-          394
+          404
         ],
         "0x2502": [
           264,
-          -356,
+          -357,
           351,
-          1056
+          1077
         ],
         "0x2503": [
           221,
-          -356,
+          -357,
           393,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 495,
       "recorded_xheight": 495,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Light.ttf",
-      "sha256": "a3ba04ce3cb503d4fe6f75bca277d97fa851e41ca0cfc681ce4c9bde4fbd4fd7",
+      "sha256": "ab179baaba228399559857caa5f677ff80b5cd0c4b110acd96e8c2dfe700c416",
       "source_sha256": "ac2ce72941aeba486d30da4d55957f15d3888c1f302e73482cf3fe74a56ef2c6",
       "checks": {
         "ots": true,
@@ -557,74 +557,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          320,
+          330,
           634,
-          381
+          391
         ],
         "0x2502": [
           277,
-          -356,
+          -357,
           338,
-          1056
+          1077
         ],
         "0x2503": [
           231,
-          -356,
+          -357,
           383,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 490,
       "recorded_xheight": 490,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-LightItalic.ttf",
-      "sha256": "ffc7e511249ead494ced24520ccbb038f6095fabd8730832055ba3b2e70d73d1",
+      "sha256": "c6a3beaedaf469fdf7a4c2f193bb8f7a3b316bfb5853dac940809efa493929a5",
       "source_sha256": "9a93126429e91bccdda7109860ed0dfdbe3c66ea1702b371dfb17a56b55aef5c",
       "checks": {
         "ots": true,
@@ -709,74 +709,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          320,
+          330,
           634,
-          381
+          391
         ],
         "0x2502": [
           277,
-          -356,
+          -357,
           338,
-          1056
+          1077
         ],
         "0x2503": [
           231,
-          -356,
+          -357,
           383,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 490,
       "recorded_xheight": 490,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Medium.ttf",
-      "sha256": "de57163d4027fdb3ee9636a47aa5245af5a415d18697875033e2776d1fc6d5ba",
+      "sha256": "91b42fd75a0ae87d18cde520c887a44f04cb0372cef8377de27d20bc442129fb",
       "source_sha256": "346b87209566d93376205581b22541833375fb835e98f707d76585de5c3b54c9",
       "checks": {
         "ots": true,
@@ -861,74 +861,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          294,
+          304,
           634,
-          406
+          416
         ],
         "0x2502": [
           251,
-          -356,
+          -357,
           363,
-          1056
+          1077
         ],
         "0x2503": [
           211,
-          -356,
+          -357,
           403,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 501,
       "recorded_xheight": 501,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-MediumItalic.ttf",
-      "sha256": "663d3360b82cbc2d12c927c279ab2dc1fd8224d94778f70c70d6f9655f99bd19",
+      "sha256": "b48e3b5752b8dd80be8af8d224b29be7a5f3c51acd44bc7d9de734a9183b1e9a",
       "source_sha256": "469b93e5789ff6336840b3e30cb07a288a355d992aa18af7544eec6fed8219ea",
       "checks": {
         "ots": true,
@@ -1013,74 +1013,74 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          294,
+          304,
           634,
-          406
+          416
         ],
         "0x2502": [
           251,
-          -356,
+          -357,
           363,
-          1056
+          1077
         ],
         "0x2503": [
           211,
-          -356,
+          -357,
           403,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 501,
       "recorded_xheight": 501,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     },
     {
       "file": "IntelOneMono-Regular.ttf",
-      "sha256": "0b588b8667358e80a811376631428619e6bcc69282e42f97b4a088b948fbca4d",
+      "sha256": "de59010d26c7e7581eccaffc45a74627cf6cfd64b02032c520c3ea4d1958e06d",
       "source_sha256": "ca7968fea6381d0cfa91ab8f70d50a9fb256867fbe63170aa24bb5afe68532a9",
       "checks": {
         "ots": true,
@@ -1166,75 +1166,75 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          307,
+          317,
           634,
-          394
+          404
         ],
         "0x2502": [
           264,
-          -356,
+          -357,
           351,
-          1056
+          1077
         ],
         "0x2503": [
           221,
-          -356,
+          -357,
           393,
-          1056
+          1077
         ],
         "0x2580": [
           0,
-          350,
+          360,
           614,
-          1000
+          1020
         ],
         "0x2584": [
           0,
           -300,
           614,
-          350
+          360
         ],
         "0x2588": [
           0,
           -300,
           614,
-          1000
+          1020
         ],
         "0x258c": [
           0,
           -300,
           307,
-          1000
+          1020
         ],
         "0x2590": [
           307,
           -300,
           614,
-          1000
+          1020
         ],
         "0xe0b0": [
           -20,
           -300,
           601,
-          1000
+          1020
         ],
         "0xe0b2": [
           13,
           -300,
           634,
-          1000
+          1020
         ]
       },
       "outside_Win_bounds": {},
       "real_xheight": 495,
       "recorded_xheight": 495,
-      "preferred_line_height": 1300,
+      "preferred_line_height": 1320,
       "Win_line_height": 1500
     }
   ],
   "collection": {
     "file": "IntelOneMono.ttc",
-    "sha256": "21ca345b598062005cc249fcd04ca65d1bef14ed3498b78b9fac4114d85f688e",
+    "sha256": "c4e67ae3b2de3cfaa9dc720cf0e8caa0451867576048eadc5380130a844ea0a4",
     "checks": {
       "TTC_signature": true,
       "exactly_eight_faces": true,
@@ -1279,7 +1279,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 1,
@@ -1292,7 +1292,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 2,
@@ -1305,7 +1305,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 3,
@@ -1318,7 +1318,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 4,
@@ -1331,7 +1331,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 5,
@@ -1344,7 +1344,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 6,
@@ -1357,7 +1357,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       },
       {
         "index": 7,
@@ -1370,7 +1370,7 @@
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1300
+        "preferred_line_height": 1320
       }
     ],
     "ots_message": "File sanitized successfully!",

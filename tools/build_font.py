@@ -29,13 +29,13 @@ from fontTools.ttLib import TTCollection, TTFont
 from cff_components import classify, splitContours
 
 FAMILY = "Intel One Mono"
-VERSION = "1.509"
-BUILD_DATE = "2026-12-02"
+VERSION = "1.512"
+BUILD_DATE = "2026-12-07"
 REGULAR_XHEIGHT = 495
 DELTA = REGULAR_XHEIGHT - 465  # Upstream Regular and Italic x-height
 # Add the extra line space above the baseline so vertical box strokes still
 # fit the existing Windows clipping descent of 360 units.
-ASCENT, DESCENT = 1000, -300
+ASCENT, DESCENT = 1020, -300
 LINE_HEIGHT = ASCENT - DESCENT
 WIN_ASCENT, WIN_DESCENT = 1140, 360
 MAX_ERROR = 0.1
