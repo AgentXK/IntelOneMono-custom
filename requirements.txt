@@ -1,5 +1,8 @@
 afdko==5.0.1
 fonttools==4.68.0
+ufo2ft==3.11.0
+ufoLib2==0.19.1
+vttcompilepy==0.0.1.13
 uharfbuzz==0.57.0
 freetype-py==2.5.1
 opentype-sanitizer==9.2.0

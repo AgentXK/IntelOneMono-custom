@@ -1,29 +1,27 @@
 {
   "family": "Intel One Mono",
-  "validation_date": "2026-12-07",
+  "validation_date": "2026-12-14",
   "all_checks_passed": true,
   "total_failed_checks": 0,
-  "total_TTF_rasterizer_loads": 44320,
-  "total_TTC_rasterizer_loads": 44320,
+  "total_TTF_rasterizer_loads": 99720,
+  "total_TTC_rasterizer_loads": 99720,
   "limitations": [
     "No physical macOS or Windows installation was tested; application line-height overrides remain application-dependent.",
-    "Preferred hhea/typo line-height is 1.32 em, while legacy applications reading Win metrics may use 1.50 em.",
-    "All standalone glyph bounds fit the Win clipping metrics; arbitrary stacked combining marks may exceed those bounds or overlap at compact spacing.",
-    "The original font supports only selected GPOS base/mark combinations; those source limitations remain.",
-    "AFDKO otf2ttf does not preserve CFF hinting as TrueType hinting; these final TTFs have converter-generated unhinted outlines."
+    "The hhea, OS/2 typographic and Windows line heights match the original 1.38 em.",
+    "Original tall accented capitals and overshooting box strokes can exceed the original Windows clipping bounds.",
+    "The original font supports only selected GPOS base/mark combinations; those source limitations remain."
   ],
   "fonts": [
     {
       "file": "IntelOneMono-Bold.ttf",
-      "sha256": "d4e4b2a440b60c7e54737d221790bdad43de41775e200947e4ff28dc8ea8d4f8",
-      "source_sha256": "30c297c63a73921bcfb392904f5541faf2722f8739cc4fe9739ac14f8c8eaec6",
+      "sha256": "e833b7c0649f5d99b573f54c0c2dfe8d357ce9a2571bcf04c9fc57292e84e666",
+      "source_sha256": "dbc7aea81749bf871df972433e8ece09ca428d68bcdeb0a2bf2569c4f1f7bded",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -36,16 +34,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -54,15 +59,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 6.0,
+        "12": 6.0,
+        "13": 7.0,
+        "14": 7.0,
+        "15": 8.0,
+        "16": 8.0,
+        "17": 9.0,
+        "18": 9.0,
+        "19": 10.0,
+        "20": 10.0,
+        "21": 11.0,
+        "22": 11.0,
+        "23": 12.0,
+        "24": 12.0,
+        "25": 13.0,
+        "26": 13.0,
+        "27": 14.0,
+        "28": 14.0,
+        "29": 15.0,
+        "30": 15.0,
+        "31": 16.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -100,82 +130,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          288,
+          258,
           634,
-          432
+          402
         ],
         "0x2502": [
           235,
-          -357,
+          -420,
           379,
-          1077
+          1080
         ],
         "0x2503": [
           199,
-          -357,
+          -420,
           415,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 507,
       "recorded_xheight": 507,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-BoldItalic.ttf",
-      "sha256": "f992c8416812331bd38d34da47c62a753f89e1a8c86c348a422ba6cdaf74aac8",
-      "source_sha256": "2b0f7c4e13845c3720c07a5d4efe9df626d3be10f606e5c94732ef4b3f36d3bd",
+      "sha256": "5a6dce4be15c35c695e26fde15b1a2b2218fde046ee1c4e5afc41687a1c75cc8",
+      "source_sha256": "3a9525a7b160abed3054a8f24b91b3de53fb31072000dd9a333a08b050edeaae",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -188,16 +218,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -206,15 +243,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 6.0,
+        "12": 6.0,
+        "13": 7.0,
+        "14": 7.0,
+        "15": 8.0,
+        "16": 8.0,
+        "17": 9.0,
+        "18": 9.0,
+        "19": 10.0,
+        "20": 10.0,
+        "21": 11.0,
+        "22": 11.0,
+        "23": 12.0,
+        "24": 12.0,
+        "25": 13.0,
+        "26": 13.0,
+        "27": 14.0,
+        "28": 14.0,
+        "29": 15.0,
+        "30": 15.0,
+        "31": 16.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -252,82 +314,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          288,
+          258,
           634,
-          432
+          402
         ],
         "0x2502": [
           235,
-          -357,
+          -420,
           379,
-          1077
+          1080
         ],
         "0x2503": [
           199,
-          -357,
+          -420,
           415,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 507,
       "recorded_xheight": 507,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Italic.ttf",
-      "sha256": "1fe749597ee7cacaff0312949beaf11465fcfaea4739594b0ec91bb2950e6680",
-      "source_sha256": "8ef394a3e9d3d83d07556a14c04a9a1ceac8deaae152c608d82145c42812ace1",
+      "sha256": "22603df6bdbbdeacb11a22d8455ad99e939be04427e9e9ba20443b39dc3c2b64",
+      "source_sha256": "3da45bb3e32262a9f901a4ae6c098b46bfa4b453ad976ef592d85e3c0328974b",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -341,16 +403,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -359,15 +428,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 5.0,
+        "12": 6.0,
+        "13": 6.0,
+        "14": 7.0,
+        "15": 7.0,
+        "16": 8.0,
+        "17": 8.0,
+        "18": 9.0,
+        "19": 9.0,
+        "20": 10.0,
+        "21": 10.0,
+        "22": 11.0,
+        "23": 11.0,
+        "24": 12.0,
+        "25": 12.0,
+        "26": 13.0,
+        "27": 13.0,
+        "28": 14.0,
+        "29": 14.0,
+        "30": 15.0,
+        "31": 15.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -405,82 +499,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          317,
+          287,
           634,
-          404
+          374
         ],
         "0x2502": [
           264,
-          -357,
+          -420,
           351,
-          1077
+          1080
         ],
         "0x2503": [
           221,
-          -357,
+          -420,
           393,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 495,
       "recorded_xheight": 495,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Light.ttf",
-      "sha256": "ab179baaba228399559857caa5f677ff80b5cd0c4b110acd96e8c2dfe700c416",
-      "source_sha256": "ac2ce72941aeba486d30da4d55957f15d3888c1f302e73482cf3fe74a56ef2c6",
+      "sha256": "a9fa629734f57d208e6854b4bd7522199ecc1ba8dc6f550a6a2f13ba2b25e4af",
+      "source_sha256": "9825c44e7bcf7a1f813b3ad82298c1f4362949786c03b34fb94968813ccb8ef2",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -493,16 +587,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -511,15 +612,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 5.0,
+        "12": 6.0,
+        "13": 6.0,
+        "14": 7.0,
+        "15": 7.0,
+        "16": 8.0,
+        "17": 8.0,
+        "18": 9.0,
+        "19": 9.0,
+        "20": 10.0,
+        "21": 10.0,
+        "22": 11.0,
+        "23": 11.0,
+        "24": 12.0,
+        "25": 12.0,
+        "26": 13.0,
+        "27": 13.0,
+        "28": 14.0,
+        "29": 14.0,
+        "30": 15.0,
+        "31": 15.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -557,82 +683,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          330,
+          300,
           634,
-          391
+          361
         ],
         "0x2502": [
           277,
-          -357,
+          -420,
           338,
-          1077
+          1080
         ],
         "0x2503": [
           231,
-          -357,
+          -420,
           383,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 136,
+      "new_outside_Win_bounds": [],
       "real_xheight": 490,
       "recorded_xheight": 490,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-LightItalic.ttf",
-      "sha256": "c6a3beaedaf469fdf7a4c2f193bb8f7a3b316bfb5853dac940809efa493929a5",
-      "source_sha256": "9a93126429e91bccdda7109860ed0dfdbe3c66ea1702b371dfb17a56b55aef5c",
+      "sha256": "76d090698294bd9497c13b44e253ec66a0a8bed5b7d7c06dcb461b67d9a71546",
+      "source_sha256": "cdeed7db7e09e217f3ad173bee614aae8562fffc1ecc1b3f1674f683bd2a9009",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -645,16 +771,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -663,15 +796,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 5.0,
+        "12": 6.0,
+        "13": 6.0,
+        "14": 7.0,
+        "15": 7.0,
+        "16": 8.0,
+        "17": 8.0,
+        "18": 9.0,
+        "19": 9.0,
+        "20": 10.0,
+        "21": 10.0,
+        "22": 11.0,
+        "23": 11.0,
+        "24": 12.0,
+        "25": 12.0,
+        "26": 13.0,
+        "27": 13.0,
+        "28": 14.0,
+        "29": 14.0,
+        "30": 15.0,
+        "31": 15.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -709,82 +867,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          330,
+          300,
           634,
-          391
+          361
         ],
         "0x2502": [
           277,
-          -357,
+          -420,
           338,
-          1077
+          1080
         ],
         "0x2503": [
           231,
-          -357,
+          -420,
           383,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 136,
+      "new_outside_Win_bounds": [],
       "real_xheight": 490,
       "recorded_xheight": 490,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Medium.ttf",
-      "sha256": "91b42fd75a0ae87d18cde520c887a44f04cb0372cef8377de27d20bc442129fb",
-      "source_sha256": "346b87209566d93376205581b22541833375fb835e98f707d76585de5c3b54c9",
+      "sha256": "6208d02d2861437b7a9e88ccedfb75358a8f1569ccaa3b0ca1933b94cd3be7f8",
+      "source_sha256": "afcaaa4141e539d698179ed8fe98784cf28050a67b615c44522b6506b765a471",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -797,16 +955,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -815,15 +980,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 914,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 6.0,
+        "12": 6.0,
+        "13": 7.0,
+        "14": 7.0,
+        "15": 8.0,
+        "16": 8.0,
+        "17": 9.0,
+        "18": 9.0,
+        "19": 10.0,
+        "20": 10.0,
+        "21": 11.0,
+        "22": 11.0,
+        "23": 12.0,
+        "24": 12.0,
+        "25": 13.0,
+        "26": 13.0,
+        "27": 14.0,
+        "28": 14.0,
+        "29": 15.0,
+        "30": 15.0,
+        "31": 16.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -861,82 +1051,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          304,
+          274,
           634,
-          416
+          386
         ],
         "0x2502": [
           251,
-          -357,
+          -420,
           363,
-          1077
+          1080
         ],
         "0x2503": [
           211,
-          -357,
+          -420,
           403,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 501,
       "recorded_xheight": 501,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-MediumItalic.ttf",
-      "sha256": "b48e3b5752b8dd80be8af8d224b29be7a5f3c51acd44bc7d9de734a9183b1e9a",
-      "source_sha256": "469b93e5789ff6336840b3e30cb07a288a355d992aa18af7544eec6fed8219ea",
+      "sha256": "06fe0b4251c57c4901c29c09e7e50e34a6d3f1fed0d3c789464c72c27d257402",
+      "source_sha256": "5116c077c82f60e5f2a2cff3013504b30bc8688c7800d41b7636d7782a048e2b",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -949,16 +1139,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -967,15 +1164,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 913,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 6.0,
+        "12": 6.0,
+        "13": 7.0,
+        "14": 7.0,
+        "15": 8.0,
+        "16": 8.0,
+        "17": 9.0,
+        "18": 9.0,
+        "19": 10.0,
+        "20": 10.0,
+        "21": 11.0,
+        "22": 11.0,
+        "23": 12.0,
+        "24": 12.0,
+        "25": 13.0,
+        "26": 13.0,
+        "27": 14.0,
+        "28": 14.0,
+        "29": 15.0,
+        "30": 15.0,
+        "31": 16.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -1013,82 +1235,82 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          304,
+          274,
           634,
-          416
+          386
         ],
         "0x2502": [
           251,
-          -357,
+          -420,
           363,
-          1077
+          1080
         ],
         "0x2503": [
           211,
-          -357,
+          -420,
           403,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 501,
       "recorded_xheight": 501,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Regular.ttf",
-      "sha256": "de59010d26c7e7581eccaffc45a74627cf6cfd64b02032c520c3ea4d1958e06d",
-      "source_sha256": "ca7968fea6381d0cfa91ab8f70d50a9fb256867fbe63170aa24bb5afe68532a9",
+      "sha256": "53a6e08c6ba98737f961aea52c8aa9c1a3520d3b077923caa1b7a5ba9fb49b47",
+      "source_sha256": "4f7c53457806dd33fcb297f94313fd2c266bc912265a59ec55c93e4de57df3cd",
       "checks": {
         "ots": true,
         "final_is_TrueType_glyf_not_CFF": true,
-        "final_matches_independent_AFDKO_conversion": true,
         "glyph_order_preserved": true,
         "all_advance_widths_preserved": true,
-        "bearing_offsets_match_CFF_conversion_convention": true,
+        "bearing_offsets_follow_native_outline_bounds": true,
         "all_cmap_subtables_preserved": true,
         "GSUB_preserved": true,
         "original_display_family_and_style_names_preserved": true,
@@ -1102,16 +1324,23 @@
         "lowercase_s_bottom_preserved": true,
         "lowercase_s_spine_is_translated_without_stretching": true,
         "lowercase_s_spine_thickness_preserved": true,
-        "all_non_target_outlines_match_independently_converted_official_CFF": true,
+        "all_non_target_outlines_match_official_TrueType": true,
+        "TrueType_contour_and_component_indices_preserved": true,
+        "original_glyph_hint_programs_preserved": true,
+        "compiled_VTT_tables_present": true,
+        "VTT_source_tables_stripped": true,
+        "original_hint_functions_and_gridfit_settings_preserved": true,
+        "VTT_xheight_zone_matches_outline_and_other_CVT_values_preserved": true,
         "preferred_hhea_and_typo_metrics": true,
         "USE_TYPO_METRICS_set": true,
-        "Win_metrics_1140_360": true,
-        "all_glyph_bounds_fit_Win_metrics": true,
+        "original_Win_metrics": true,
+        "no_new_glyph_bounds_outside_original_Win_metrics": true,
         "full_block_matches_cell": true,
         "box_vertical_lines_cover_cell": true,
         "powerline_arrows_cover_cell": true,
-        "FreeType_every_glyph_12_16_24_32_ppem": true,
+        "FreeType_native_hinting_at_screen_sizes": true,
         "FreeType_preferred_height": true,
+        "hinted_xheight_grows_monotonically_with_ppem": true,
         "sample_shaping_glyphs_and_advances_preserved": true,
         "live_mark_attachment_top_moves_bottom_and_caps_stay": true,
         "no_new_canonical_equivalence_failures": true,
@@ -1120,15 +1349,40 @@
       "failures": [],
       "glyph_count": 1385,
       "unicode_entries": 1116,
-      "protected_unchanged_glyphs_checked": 958,
+      "protected_unchanged_glyphs_checked": 1158,
       "altered_protected_glyphs": [],
-      "independent_conversion_different_tables": [],
-      "AFDKO_max_error": 0.1,
-      "AFDKO_post_format": 2.0,
-      "AFDKO_reverse_direction": true,
+      "changed_point_structures": [],
+      "changed_hint_programs": [],
+      "hinted_glyphs": 915,
+      "hinted_xheight_by_ppem": {
+        "9": 5.0,
+        "10": 5.0,
+        "11": 5.0,
+        "12": 6.0,
+        "13": 6.0,
+        "14": 7.0,
+        "15": 7.0,
+        "16": 8.0,
+        "17": 8.0,
+        "18": 9.0,
+        "19": 9.0,
+        "20": 10.0,
+        "21": 10.0,
+        "22": 11.0,
+        "23": 11.0,
+        "24": 12.0,
+        "25": 12.0,
+        "26": 13.0,
+        "27": 13.0,
+        "28": 14.0,
+        "29": 14.0,
+        "30": 15.0,
+        "31": 15.0,
+        "32": 16.0
+      },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
-      "rasterizer_loads": 5540,
+      "rasterizer_loads": 12465,
       "rasterizer_failures": [],
       "canonical_pairs_tested": 341,
       "new_canonical_failures": [],
@@ -1166,75 +1420,76 @@
       "cell_bounds": {
         "0x2500": [
           -20,
-          317,
+          287,
           634,
-          404
+          374
         ],
         "0x2502": [
           264,
-          -357,
+          -420,
           351,
-          1077
+          1080
         ],
         "0x2503": [
           221,
-          -357,
+          -420,
           393,
-          1077
+          1080
         ],
         "0x2580": [
           0,
-          360,
+          330,
           614,
           1020
         ],
         "0x2584": [
           0,
-          -300,
+          -360,
           614,
-          360
+          330
         ],
         "0x2588": [
           0,
-          -300,
+          -360,
           614,
           1020
         ],
         "0x258c": [
           0,
-          -300,
+          -360,
           307,
           1020
         ],
         "0x2590": [
           307,
-          -300,
+          -360,
           614,
           1020
         ],
         "0xe0b0": [
           -20,
-          -300,
+          -360,
           601,
           1020
         ],
         "0xe0b2": [
           13,
-          -300,
+          -360,
           634,
           1020
         ]
       },
-      "outside_Win_bounds": {},
+      "inherited_outside_Win_bounds": 138,
+      "new_outside_Win_bounds": [],
       "real_xheight": 495,
       "recorded_xheight": 495,
-      "preferred_line_height": 1320,
-      "Win_line_height": 1500
+      "preferred_line_height": 1380,
+      "Win_line_height": 1380
     }
   ],
   "collection": {
     "file": "IntelOneMono.ttc",
-    "sha256": "c4e67ae3b2de3cfaa9dc720cf0e8caa0451867576048eadc5380130a844ea0a4",
+    "sha256": "eb5ec329b6c738016081b292fe64a3a14ef62b9cf9d645e216e93dd54e997066",
     "checks": {
       "TTC_signature": true,
       "exactly_eight_faces": true,
@@ -1275,11 +1530,11 @@
         "subfamily": "Regular",
         "source_ttf": "IntelOneMono-Regular.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 1,
@@ -1288,11 +1543,11 @@
         "subfamily": "Italic",
         "source_ttf": "IntelOneMono-Italic.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 2,
@@ -1301,11 +1556,11 @@
         "subfamily": "Light",
         "source_ttf": "IntelOneMono-Light.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 3,
@@ -1314,11 +1569,11 @@
         "subfamily": "Light Italic",
         "source_ttf": "IntelOneMono-LightItalic.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 4,
@@ -1327,11 +1582,11 @@
         "subfamily": "Medium",
         "source_ttf": "IntelOneMono-Medium.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 5,
@@ -1340,11 +1595,11 @@
         "subfamily": "Medium Italic",
         "source_ttf": "IntelOneMono-MediumItalic.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 6,
@@ -1353,11 +1608,11 @@
         "subfamily": "Bold",
         "source_ttf": "IntelOneMono-Bold.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       },
       {
         "index": 7,
@@ -1366,15 +1621,15 @@
         "subfamily": "Bold Italic",
         "source_ttf": "IntelOneMono-BoldItalic.ttf",
         "different_tables": [],
-        "rasterizer_loads": 5540,
+        "rasterizer_loads": 12465,
         "rasterizer_failures": [],
         "FreeType_num_faces": 8,
         "FreeType_glyph_count": 1385,
-        "preferred_line_height": 1320
+        "preferred_line_height": 1380
       }
     ],
     "ots_message": "File sanitized successfully!",
-    "rasterizer_loads": 44320,
+    "rasterizer_loads": 99720,
     "comparison_note": "All table payloads compared; only head checksumAdjustment and modified timestamp are normalized."
   }
 }

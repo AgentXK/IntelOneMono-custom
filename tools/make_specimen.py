@@ -15,7 +15,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 OUT = SCRIPT_DIR.parent if SCRIPT_DIR.name == "tools" else SCRIPT_DIR
-UPSTREAM = OUT / "source-ttf"
+UPSTREAM = OUT / "upstream" / "fonts" / "intel-one-mono-ttf"
+if not UPSTREAM.is_dir():
+    UPSTREAM = OUT / "source-ttf"
 MODIFIED = OUT / "fonts"
 
 def find_cjk(bold=False):
@@ -96,14 +98,15 @@ def render_png(before: dict, after: dict) -> Path:
         text(x+w-22,y+64,note,ui(18),muted,anchor="rs")
     text(MARGIN,48,"TYPE SPECIMEN  /  定制字体对比",ui(19,True),teal)
     text(MARGIN,89,"Intel One Mono",ui(57,True))
-    text(MARGIN,170,f'x-height {after["xheight"]} · 行高 {after["line"]/after["upm"]:.2f} em · AFDKO 导出',ui(28),muted)
+    text(MARGIN,170,f'x-height {after["xheight"]} · 行高 {after["line"]/after["upm"]:.2f} em · 原生 TrueType / VTT',ui(28),muted)
     text(WIDTH-MARGIN,111,"基于 Intel One Mono 1.5.0",ui(21),muted,"rt")
     text(WIDTH-MARGIN,151,"两侧始终使用相同字号",ui(21),muted,"rt")
     pwidth=(WIDTH-2*MARGIN-2*20)/3
     delta=after["xheight"]/before["xheight"]-1
-    shrink=1-after["line"]/before["line"]
+    line_change=after["line"]/before["line"]-1
     pill(MARGIN,229,pwidth,"小写 x-height",f'{before["xheight"]} → {after["xheight"]}',f"+{delta:.1%}",teal)
-    pill(MARGIN+pwidth+20,229,pwidth,"推荐行高（每 em = 1000）",f'{before["line"]} → {after["line"]}',f"−{shrink:.1%}",teal)
+    pill(MARGIN+pwidth+20,229,pwidth,"推荐行高（每 em = 1000）",f'{before["line"]} → {after["line"]}',
+         f"{line_change:+.1%}" if line_change else "原版行高",teal)
     pill(MARGIN+2*(pwidth+20),229,pwidth,"等宽字符的前进宽度",f'{before["advance"]} → {after["advance"]}',"保持对齐")
     text(MARGIN,369,"01  字形比例",ui(25,True))
     text(WIDTH-MARGIN,374,"同字号 · 同基线 · 大写高度保持不变",ui(19),muted,"rt")
@@ -159,7 +162,7 @@ def render_html(before:dict,after:dict)->Path:
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Intel One Mono · XH__XAFTER__ / LH__LAFTER__ / AFDKO 修改版对比</title>
+<title>Intel One Mono · XH__XAFTER__ / LH__LAFTER__ / 原生 TrueType 修改版对比</title>
 <style>
 __FONT_FACES__
 :root{color-scheme:light;--paper:#f5f4ef;--ink:#182a2c;--muted:#64706e;--accent:#087f73;--rule:#dee4de}
@@ -181,11 +184,11 @@ body.light-code .editor{background:#fff;border-color:var(--rule);color:var(--ink
 </style></head>
 <body><main>
 <div class="eyebrow">TYPE SPECIMEN / 离线字体对比</div>
-<h1>Intel One Mono <small>XH__XAFTER__ / LH__LAFTER__ / AFDKO 修改版</small></h1>
-<p class="intro">基于官方 OTF 修改并经 AFDKO otf2ttf 导出的版本：Regular x-height 为 __XAFTER__，保留原字体名称。左侧为官方原版 TTF，右侧为本次最终 TTF。两侧字号始终相同；你可以编辑任意一侧的代码，另一侧会同步显示，并切换行距模式单独比较字形。</p>
+<h1>Intel One Mono <small>XH__XAFTER__ / LH__LAFTER__ / TrueType UFO + VTT</small></h1>
+<p class="intro">从官方 TrueType UFO 重建，使用 Microsoft VTT 重新编译原版的手工屏幕微调。左侧为官方原版，右侧为 Regular x-height __XAFTER__ 的修改版。两侧使用相同字号和推荐行高；编辑任意一侧的代码，另一侧会同步显示。</p>
 <section class="metrics" aria-label="度量变化">
 <div class="metric"><span>Regular 小写 x-height</span><strong>__XBEFORE__ → __XAFTER__</strong><em>约 +__XPERCENT__%</em></div>
-<div class="metric"><span>推荐行高 / 每 em = 1000</span><strong>__LBEFORE__ → __LAFTER__</strong><em>约 −__LPERCENT__%</em></div>
+<div class="metric"><span>推荐行高 / 每 em = 1000</span><strong>__LBEFORE__ → __LAFTER__</strong><em>__LINE_CHANGE__</em></div>
 <div class="metric"><span>等宽字符的前进宽度</span><strong>__ADVANCE__ → __ADVANCE__</strong><em>保持对齐</em></div>
 </section>
 <section class="controls" aria-label="对比设置">
@@ -218,7 +221,7 @@ b d f h k l  g j p q y
 b d f h k l  g j p q y
 á / á    ë / ë    ñ / ñ</pre></div></div></section>
 <p class="note">保留原字体名称；安装时请停用或替换旧版。所有对比用字体均已嵌入本文件，断网也能打开。本页中的中文使用系统字体补充；修改对象是原字体覆盖的字符。表中数字使用字体设计单位，不是屏幕像素。</p>
-<footer class="footer">原始字体：<a href="https://github.com/intel/intel-one-mono" target="_blank" rel="noopener">Intel One Mono</a> · Copyright 2023–2026 The Intel One Mono Project Authors。<br>原版与修改版遵循 <a href="https://openfontlicense.org/open-font-license-official-text/" target="_blank" rel="noopener">SIL Open Font License 1.1</a>。本文件对比官方原版 TTF 与本次 AFDKO 导出的定制 TTF；本次输出不含 TrueType hinting。安装包另有含 8 款样式的 TTC，TTF 与 TTC 任选一种安装。<details style="margin-top:12px"><summary>查看完整许可证</summary><pre style="white-space:pre-wrap;font:12px/1.7 system-ui,sans-serif">__LICENSE__</pre></details></footer>
+<footer class="footer">原始字体：<a href="https://github.com/intel/intel-one-mono" target="_blank" rel="noopener">Intel One Mono</a> · Copyright 2023–2026 The Intel One Mono Project Authors。<br>原版与修改版遵循 <a href="https://openfontlicense.org/open-font-license-official-text/" target="_blank" rel="noopener">SIL Open Font License 1.1</a>。修改版保留了原字体名称和 TrueType hinting，并按新的 x-height 调整像素对齐。8 个 TTF 与 TTC 合集任选一种安装。<details style="margin-top:12px"><summary>查看完整许可证</summary><pre style="white-space:pre-wrap;font:12px/1.7 system-ui,sans-serif">__LICENSE__</pre></details></footer>
 </main>
 <script>
 'use strict';
@@ -258,7 +261,7 @@ update();
         "__XBEFORE__":str(before["xheight"]),"__XAFTER__":str(after["xheight"]),
         "__XPERCENT__":f'{(after["xheight"]/before["xheight"]-1)*100:.1f}',
         "__LBEFORE__":str(before["line"]),"__LAFTER__":str(after["line"]),
-        "__LPERCENT__":f'{(1-after["line"]/before["line"])*100:.1f}',
+        "__LINE_CHANGE__":f'{after["line"]/before["line"]-1:+.1%}' if before["line"] != after["line"] else "原版行高",
         "__ADVANCE__":str(after["advance"]),"__CAPHEIGHT__":str(after["capheight"]),
         "__RBEFORE__":f"{ratios[0]:.2f}","__RAFTER__":f"{ratios[1]:.2f}",
         "__CODE__":html.escape(HTML_CODE),"__SAMPLE_JSON__":json.dumps(HTML_CODE,ensure_ascii=False),

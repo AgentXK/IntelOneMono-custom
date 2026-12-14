@@ -4,6 +4,7 @@ __pycache__/
 /.venv/
 
 # Original inputs, generated font binaries, and the font-embedded preview.
+/upstream/
 /source-otf/
 /source-ttf/
 /intermediate-otf/
