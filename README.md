@@ -4,7 +4,7 @@
 
 ## 修改内容
 
-- 所有样式的 x-height 增加 30 个设计单位，保留原有字重之间的差异。Regular 和 Italic 从 465 增至 495（UPM 1000）。
+- 所有样式的 x-height 增加 20 个设计单位，保留原有字重之间的差异。Regular 和 Italic 从 465 增至 485（UPM 1000）。
 - 小写 `s` 和以它为基形的重音字母保留原版的中段粗细；大写 `S` 的轮廓不变。
 - 保留原版 **1.38 em** 行高、等宽字宽和框线、方块、Powerline 轮廓。
 - 使用上游原生 TrueType UFO 和 OpenType 特性源构建，保留二次曲线和复合字形。用 Microsoft VTT 重新编译上游手工 hinting，并更新 x-height 的像素对齐。输出 8 个 TTF 和一个含全部样式的 TTC。

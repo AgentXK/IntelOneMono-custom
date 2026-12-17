@@ -1,6 +1,6 @@
 {
   "family": "Intel One Mono",
-  "validation_date": "2026-12-14",
+  "validation_date": "2026-12-17",
   "all_checks_passed": true,
   "total_failed_checks": 0,
   "total_TTF_rasterizer_loads": 99720,
@@ -14,7 +14,7 @@
   "fonts": [
     {
       "file": "IntelOneMono-Bold.ttf",
-      "sha256": "e833b7c0649f5d99b573f54c0c2dfe8d357ce9a2571bcf04c9fc57292e84e666",
+      "sha256": "d6e7b6147df7aa5ffc7df636b93f65e1c14eee97fbb360d2976a24268308fced",
       "source_sha256": "dbc7aea81749bf871df972433e8ece09ca428d68bcdeb0a2bf2569c4f1f7bded",
       "checks": {
         "ots": true,
@@ -67,27 +67,27 @@
       "hinted_xheight_by_ppem": {
         "9": 5.0,
         "10": 5.0,
-        "11": 6.0,
+        "11": 5.0,
         "12": 6.0,
-        "13": 7.0,
+        "13": 6.0,
         "14": 7.0,
-        "15": 8.0,
+        "15": 7.0,
         "16": 8.0,
-        "17": 9.0,
+        "17": 8.0,
         "18": 9.0,
-        "19": 10.0,
+        "19": 9.0,
         "20": 10.0,
-        "21": 11.0,
+        "21": 10.0,
         "22": 11.0,
-        "23": 12.0,
+        "23": 11.0,
         "24": 12.0,
-        "25": 13.0,
+        "25": 12.0,
         "26": 13.0,
-        "27": 14.0,
+        "27": 13.0,
         "28": 14.0,
-        "29": 15.0,
+        "29": 14.0,
         "30": 15.0,
-        "31": 16.0,
+        "31": 15.0,
         "32": 16.0
       },
       "bearing_offset_failures": [],
@@ -101,12 +101,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -191,14 +191,14 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 507,
-      "recorded_xheight": 507,
+      "real_xheight": 497,
+      "recorded_xheight": 497,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-BoldItalic.ttf",
-      "sha256": "5a6dce4be15c35c695e26fde15b1a2b2218fde046ee1c4e5afc41687a1c75cc8",
+      "sha256": "97a5ad4cded8f6b61bb31774cef8ed07ad0f79a4354adb7e816e073a1c87445d",
       "source_sha256": "3a9525a7b160abed3054a8f24b91b3de53fb31072000dd9a333a08b050edeaae",
       "checks": {
         "ots": true,
@@ -251,27 +251,27 @@
       "hinted_xheight_by_ppem": {
         "9": 5.0,
         "10": 5.0,
-        "11": 6.0,
+        "11": 5.0,
         "12": 6.0,
-        "13": 7.0,
+        "13": 6.0,
         "14": 7.0,
-        "15": 8.0,
+        "15": 7.0,
         "16": 8.0,
-        "17": 9.0,
+        "17": 8.0,
         "18": 9.0,
-        "19": 10.0,
+        "19": 9.0,
         "20": 10.0,
-        "21": 11.0,
+        "21": 10.0,
         "22": 11.0,
-        "23": 12.0,
+        "23": 11.0,
         "24": 12.0,
-        "25": 13.0,
+        "25": 12.0,
         "26": 13.0,
-        "27": 14.0,
+        "27": 13.0,
         "28": 14.0,
-        "29": 15.0,
+        "29": 14.0,
         "30": 15.0,
-        "31": 16.0,
+        "31": 15.0,
         "32": 16.0
       },
       "bearing_offset_failures": [],
@@ -285,12 +285,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -309,7 +309,7 @@
       },
       "lowercase_s_spine_thickness": {
         "original": 126.64,
-        "modified": 126.63
+        "modified": 126.64
       },
       "cell_bounds": {
         "0x2500": [
@@ -375,14 +375,14 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 507,
-      "recorded_xheight": 507,
+      "real_xheight": 497,
+      "recorded_xheight": 497,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Italic.ttf",
-      "sha256": "22603df6bdbbdeacb11a22d8455ad99e939be04427e9e9ba20443b39dc3c2b64",
+      "sha256": "7a49ff863b88e2a7b048dfb6b55f20c2cd10b7d3aa0c8275ea724cd2565dcb2b",
       "source_sha256": "3da45bb3e32262a9f901a4ae6c098b46bfa4b453ad976ef592d85e3c0328974b",
       "checks": {
         "ots": true,
@@ -470,12 +470,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -560,14 +560,14 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 495,
-      "recorded_xheight": 495,
+      "real_xheight": 485,
+      "recorded_xheight": 485,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Light.ttf",
-      "sha256": "a9fa629734f57d208e6854b4bd7522199ecc1ba8dc6f550a6a2f13ba2b25e4af",
+      "sha256": "d67829a46b1caa87cf24e494147d2df6b564dceacfd35294aaeb0de1f2f37532",
       "source_sha256": "9825c44e7bcf7a1f813b3ad82298c1f4362949786c03b34fb94968813ccb8ef2",
       "checks": {
         "ots": true,
@@ -635,13 +635,13 @@
         "23": 11.0,
         "24": 12.0,
         "25": 12.0,
-        "26": 13.0,
+        "26": 12.0,
         "27": 13.0,
-        "28": 14.0,
+        "28": 13.0,
         "29": 14.0,
-        "30": 15.0,
+        "30": 14.0,
         "31": 15.0,
-        "32": 16.0
+        "32": 15.0
       },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
@@ -654,12 +654,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -744,14 +744,14 @@
       },
       "inherited_outside_Win_bounds": 136,
       "new_outside_Win_bounds": [],
-      "real_xheight": 490,
-      "recorded_xheight": 490,
+      "real_xheight": 480,
+      "recorded_xheight": 480,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-LightItalic.ttf",
-      "sha256": "76d090698294bd9497c13b44e253ec66a0a8bed5b7d7c06dcb461b67d9a71546",
+      "sha256": "2f9bfccb8a7490fb9559abd046ca5aaf1fb8d661b7245141fd2ffc75a43e32a3",
       "source_sha256": "cdeed7db7e09e217f3ad173bee614aae8562fffc1ecc1b3f1674f683bd2a9009",
       "checks": {
         "ots": true,
@@ -819,13 +819,13 @@
         "23": 11.0,
         "24": 12.0,
         "25": 12.0,
-        "26": 13.0,
+        "26": 12.0,
         "27": 13.0,
-        "28": 14.0,
+        "28": 13.0,
         "29": 14.0,
-        "30": 15.0,
+        "30": 14.0,
         "31": 15.0,
-        "32": 16.0
+        "32": 15.0
       },
       "bearing_offset_failures": [],
       "ots_message": "File sanitized successfully!",
@@ -838,12 +838,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -862,7 +862,7 @@
       },
       "lowercase_s_spine_thickness": {
         "original": 62.36,
-        "modified": 62.36
+        "modified": 62.37
       },
       "cell_bounds": {
         "0x2500": [
@@ -928,14 +928,14 @@
       },
       "inherited_outside_Win_bounds": 136,
       "new_outside_Win_bounds": [],
-      "real_xheight": 490,
-      "recorded_xheight": 490,
+      "real_xheight": 480,
+      "recorded_xheight": 480,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Medium.ttf",
-      "sha256": "6208d02d2861437b7a9e88ccedfb75358a8f1569ccaa3b0ca1933b94cd3be7f8",
+      "sha256": "d3a58da1180b4a6030b35e843745db195d9cc442b11ab8d156679853b4a55e0c",
       "source_sha256": "afcaaa4141e539d698179ed8fe98784cf28050a67b615c44522b6506b765a471",
       "checks": {
         "ots": true,
@@ -988,27 +988,27 @@
       "hinted_xheight_by_ppem": {
         "9": 5.0,
         "10": 5.0,
-        "11": 6.0,
+        "11": 5.0,
         "12": 6.0,
-        "13": 7.0,
+        "13": 6.0,
         "14": 7.0,
-        "15": 8.0,
+        "15": 7.0,
         "16": 8.0,
-        "17": 9.0,
+        "17": 8.0,
         "18": 9.0,
-        "19": 10.0,
+        "19": 9.0,
         "20": 10.0,
-        "21": 11.0,
+        "21": 10.0,
         "22": 11.0,
-        "23": 12.0,
+        "23": 11.0,
         "24": 12.0,
-        "25": 13.0,
+        "25": 12.0,
         "26": 13.0,
-        "27": 14.0,
+        "27": 13.0,
         "28": 14.0,
-        "29": 15.0,
+        "29": 14.0,
         "30": 15.0,
-        "31": 16.0,
+        "31": 15.0,
         "32": 16.0
       },
       "bearing_offset_failures": [],
@@ -1022,12 +1022,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -1112,14 +1112,14 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 501,
-      "recorded_xheight": 501,
+      "real_xheight": 491,
+      "recorded_xheight": 491,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-MediumItalic.ttf",
-      "sha256": "06fe0b4251c57c4901c29c09e7e50e34a6d3f1fed0d3c789464c72c27d257402",
+      "sha256": "3532e8463031e7f5be7c98076fc26e2b8a9d72ae4d8579f169886e3ddf2ee3c7",
       "source_sha256": "5116c077c82f60e5f2a2cff3013504b30bc8688c7800d41b7636d7782a048e2b",
       "checks": {
         "ots": true,
@@ -1172,27 +1172,27 @@
       "hinted_xheight_by_ppem": {
         "9": 5.0,
         "10": 5.0,
-        "11": 6.0,
+        "11": 5.0,
         "12": 6.0,
-        "13": 7.0,
+        "13": 6.0,
         "14": 7.0,
-        "15": 8.0,
+        "15": 7.0,
         "16": 8.0,
-        "17": 9.0,
+        "17": 8.0,
         "18": 9.0,
-        "19": 10.0,
+        "19": 9.0,
         "20": 10.0,
-        "21": 11.0,
+        "21": 10.0,
         "22": 11.0,
-        "23": 12.0,
+        "23": 11.0,
         "24": 12.0,
-        "25": 13.0,
+        "25": 12.0,
         "26": 13.0,
-        "27": 14.0,
+        "27": 13.0,
         "28": 14.0,
-        "29": 15.0,
+        "29": 14.0,
         "30": 15.0,
-        "31": 16.0,
+        "31": 15.0,
         "32": 16.0
       },
       "bearing_offset_failures": [],
@@ -1206,12 +1206,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -1230,7 +1230,7 @@
       },
       "lowercase_s_spine_thickness": {
         "original": 103.97,
-        "modified": 103.96
+        "modified": 103.97
       },
       "cell_bounds": {
         "0x2500": [
@@ -1296,14 +1296,14 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 501,
-      "recorded_xheight": 501,
+      "real_xheight": 491,
+      "recorded_xheight": 491,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     },
     {
       "file": "IntelOneMono-Regular.ttf",
-      "sha256": "53a6e08c6ba98737f961aea52c8aa9c1a3520d3b077923caa1b7a5ba9fb49b47",
+      "sha256": "fafb13fe974f700c302884d9fe694e32925f316561e7668293e8e844b3a5bb78",
       "source_sha256": "4f7c53457806dd33fcb297f94313fd2c266bc912265a59ec55c93e4de57df3cd",
       "checks": {
         "ots": true,
@@ -1391,12 +1391,12 @@
       "shaping_failures": [],
       "mark_position_probes": {
         "p̃": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "j́": {
-          "expected_y_delta": 30,
-          "observed_y_delta": 30
+          "expected_y_delta": 20,
+          "observed_y_delta": 20
         },
         "P̃": {
           "expected_y_delta": 0,
@@ -1481,15 +1481,15 @@
       },
       "inherited_outside_Win_bounds": 138,
       "new_outside_Win_bounds": [],
-      "real_xheight": 495,
-      "recorded_xheight": 495,
+      "real_xheight": 485,
+      "recorded_xheight": 485,
       "preferred_line_height": 1380,
       "Win_line_height": 1380
     }
   ],
   "collection": {
     "file": "IntelOneMono.ttc",
-    "sha256": "eb5ec329b6c738016081b292fe64a3a14ef62b9cf9d645e216e93dd54e997066",
+    "sha256": "330fc85aae12268ef669f3a42b6ea5c5af90ac10819f2fc345b9cdd3e4377340",
     "checks": {
       "TTC_signature": true,
       "exactly_eight_faces": true,

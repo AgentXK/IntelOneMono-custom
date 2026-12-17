@@ -21,8 +21,8 @@ import freetype
 import ots
 import uharfbuzz as hb
 
-EXPECTED_REGULAR_XHEIGHT = 495
-EXPECTED_XHEIGHT_DELTA = 30
+EXPECTED_REGULAR_XHEIGHT = 485
+EXPECTED_XHEIGHT_DELTA = 20
 EXPECTED_ASCENT, EXPECTED_DESCENT = 1020, -360
 EXPECTED_LINE_HEIGHT = EXPECTED_ASCENT - EXPECTED_DESCENT
 RASTER_SIZES = (9, 12, 14, 16, 18, 20, 22, 24, 32)
@@ -413,7 +413,7 @@ def main():
     failures = sum(len(r["failures"]) for r in results) + len(ttc_result["failures"])
     report = {
         "family": TTFont(fonts[0])["name"].getBestFamilyName(),
-        "validation_date": "2026-12-14",
+        "validation_date": "2026-12-17",
         "all_checks_passed": failures == 0,
         "total_failed_checks": failures,
         "total_TTF_rasterizer_loads": sum(r["rasterizer_loads"] for r in results),
