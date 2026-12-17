@@ -30,10 +30,10 @@ from ufoLib2 import Font
 from vttcompilepy import Compiler, StripLevel
 
 FAMILY = "Intel One Mono"
-VERSION = "1.514"
+VERSION = "1.515"
 BUILD_DATE = "2026-12-17"
 UPSTREAM_COMMIT = "40cd758a4a4f0178ef22d1f98837734325c4ab07"
-REGULAR_XHEIGHT = 485
+REGULAR_XHEIGHT = 490
 DELTA = REGULAR_XHEIGHT - 465  # Upstream Regular and Italic x-height
 ASCENT, DESCENT = 1020, -360
 LINE_HEIGHT = ASCENT - DESCENT
